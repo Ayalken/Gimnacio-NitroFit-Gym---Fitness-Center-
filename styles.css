@@ -246,3 +246,293 @@
   width:100%;
   clear:both;
 }
+
+
+
+
+
+
+
+
+/*Parte de horarios y planes*/
+
+/*---------------------------------*/
+/* PARTE DE HORARIOS Y PLANES */
+.offer-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
+    gap: 1rem;
+    margin-top: 1.5rem;
+}
+
+/* Tarjeta base de plan (Fondo claro como en la imagen) */
+.offer-card {
+    background: #ffffff;
+    border: 1px solid #e2e6ec;
+    border-radius: 12px;
+    padding: 1.2rem;
+    display: flex;
+    flex-direction: column;
+    gap: 0.4rem;
+    color: #111315;
+    position: relative;
+    /* Transición suave para todos los cambios */
+    transition: transform 0.25s ease, background-color 0.25s ease, border-color 0.25s ease, box-shadow 0.25s ease, color 0.25s ease;
+}
+
+/* Tarjeta destacada por defecto (Trimestral) */
+.offer-card--featured {
+    border-color: #ff6b00;
+    box-shadow: 0 4px 16px rgba(255, 107, 0, 0.12);
+}
+
+/* Etiqueta superior (1 mes, 3 meses, etc.) */
+.offer-tag {
+    align-self: flex-start;
+    font-size: 0.75rem;
+    font-weight: 700;
+    padding: 0.2rem 0.6rem;
+    border-radius: 999px;
+    background: #fff2e8;
+    color: #ff6b00;
+    transition: background-color 0.25s ease, color 0.25s ease;
+}
+
+.offer-card b {
+    font-size: 1.05rem;
+    margin-top: 0.25rem;
+    color: #111315;
+    transition: color 0.25s ease;
+}
+
+.offer-card strong {
+    font-size: 1.5rem;
+    font-weight: 800;
+    color: #111315;
+    transition: color 0.25s ease;
+}
+
+.offer-card small {
+    font-size: 0.85rem;
+    color: #64748b;
+    transition: color 0.25s ease;
+}
+
+/* EFECTO HOVER: AL PASAR EL RATÓN */
+.offer-card:hover {
+    transform: translateY(-5px);
+    background-color: #ee7c2b;
+    border-color: #ff6b00;
+    color: #ffffff;
+    box-shadow: 0 8px 24px rgba(255, 107, 0, 0.3);
+}
+
+/* Cambio de color del texto interno al pasar el ratón */
+.offer-card:hover b,
+.offer-card:hover strong,
+.offer-card:hover small {
+    color: #ffffff;
+}
+
+/* Cambio de la etiqueta superior al pasar el ratón */
+.offer-card:hover .offer-tag {
+    background-color: rgba(255, 255, 255, 0.25);
+    color: #ffffff;
+}
+
+/* BLOQUE DE HORARIOS */
+.hours-box {
+    margin-top: 1.5rem;
+    padding: 1.15rem 1.25rem;
+    border-radius: 12px;
+    background: #ffffff;
+    border: 1px solid #e2e6ec;
+    color: #111315;
+}
+
+.hours-box h4 {
+    margin: 0 0 0.85rem;
+    font-size: 1rem;
+    color: #e28949;
+}
+
+.hours-list {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+    gap: 0.75rem;
+}
+
+.hours-item {
+    display: flex;
+    flex-direction: column;
+    gap: 0.2rem;
+    padding: 0.75rem;
+    border-radius: 8px;
+    background: #f8fafc;
+    border-left: 3px solid #f87f29;
+}
+
+.hours-item span {
+    font-size: 0.85rem;
+    color: #64748b;
+}
+
+.hours-item strong {
+    font-size: 1rem;
+    color: #111315;
+}
+
+.offer-source {
+    display: block;
+    margin-top: 0.9rem;
+    color: #8b949e;
+    font-size: 0.8rem;
+}
+
+/*Horarios*/
+.nitro-hours-wrap {
+    margin-top: 1.5rem;
+    background: #ffffff;
+    border: 1px solid #e2e6ec;
+    border-radius: 12px;
+    padding: 1.25rem;
+    color: #111315;
+}
+
+.nitro-hours-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+    margin-bottom: 1rem;
+}
+
+.nitro-hours-kicker {
+    display: block;
+    font-size: 0.72rem;
+    font-weight: 800;
+    letter-spacing: 0.06em;
+    color: #ff6b00;
+}
+
+.nitro-hours-top h4 {
+    margin: 0.2rem 0 0;
+    font-size: 1.1rem;
+    color: #111315;
+}
+
+.nitro-hours-note {
+    font-size: 0.82rem;
+    color: #64748b;
+}
+
+.nitro-table-box {
+    overflow-x: auto;
+    border: 1px solid #e2e6ec;
+    border-radius: 10px;
+}
+
+.nitro-table {
+    width: 100%;
+    border-collapse: collapse;
+    text-align: left;
+    background: #ffffff;
+}
+
+.nitro-table th {
+    background: #111315;
+    color: #ffffff;
+    font-size: 0.75rem;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    padding: 0.8rem 1.1rem;
+}
+
+.nitro-table td {
+    padding: 0.85rem 1.1rem;
+    border-bottom: 1px solid #edf2f7;
+    color: #111315;
+    transition: background-color 0.2s ease, border-left-color 0.2s ease;
+}
+
+.nitro-table tbody tr:last-child td {
+    border-bottom: none;
+}
+
+.nitro-table tbody tr:hover td {
+    background-color: #fff6ef;
+}
+
+.nitro-table tbody tr:hover td:first-child {
+    box-shadow: inset 3px 0 0 #ff6b00;
+}
+
+/* Etiquetas de estado en armonía con naranja y carbón */
+.nitro-pill {
+    display: inline-block;
+    font-size: 0.75rem;
+    font-weight: 700;
+    padding: 0.22rem 0.65rem;
+    border-radius: 999px;
+}
+
+.nitro-pill--open {
+    background: #fff2e8;
+    color: #d95700;
+    border: 1px solid rgba(255, 107, 0, 0.25);
+}
+
+.nitro-pill--mid {
+    background: #f1f5f9;
+    color: #111315;
+}
+
+.nitro-pill--special {
+    background: #181b1f;
+    color: #ff8533;
+}
+
+.nitro-pill--closed {
+    background: #f8fafc;
+    color: #64748b;
+    border: 1px solid #cbd5e1;
+}
+
+/* Caja de consejos */
+.nitro-tips-box {
+    margin-top: 1.1rem;
+    background: #fff9f5;
+    border: 1px solid #ffd8bd;
+    border-left: 4px solid #ff6b00;
+    border-radius: 10px;
+    padding: 1rem 1.15rem;
+}
+
+.nitro-tips-box h5 {
+    margin: 0 0 0.6rem;
+    font-size: 0.92rem;
+    color: #111315;
+    display: flex;
+    align-items: center;
+    gap: 0.45rem;
+}
+
+.nitro-tips-box h5 i {
+    color: #ff6b00;
+}
+
+.nitro-tips-list {
+    margin: 0;
+    padding-left: 1.15rem;
+    display: flex;
+    flex-direction: column;
+    gap: 0.45rem;
+    font-size: 0.86rem;
+    color: #334155;
+    line-height: 1.45;
+}
+
+.nitro-tips-list strong {
+    color: #111315;
+}
