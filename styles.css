@@ -537,7 +537,7 @@
     color: #111315;
 }
 /*DIAGRAMA de clases*/
-/* Contenedor principal de la tarjeta */
+
 .diagram-card {
   background: #ffffff;
   border: 1px solid #e2e8f0;
@@ -575,10 +575,8 @@
 
 .diagram-caption {
   font-size: 0.875rem;
-  color: #64748b;
+  color: #ec9b20;
 }
-
-/* Contenedor que permite deslizar en pantallas pequeñas */
 .svg-scroll {
   width: 100%;
   overflow-x: auto; /* Permite scroll horizontal en celular si el diagrama es muy ancho */
@@ -587,7 +585,6 @@
   padding-bottom: 8px;
 }
 
-/* Estilo de la imagen para máxima calidad y adaptación */
 .imagen-adaptable {
   max-width: 100%;
   height: auto;
@@ -595,15 +592,70 @@
   margin: 0 auto;
 }
 
-/* Ajuste especial para celulares (pantallas menores a 768px) */
+
+/* DIAGRAMA DE CLASES */
+.diagram-card {
+  background: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 12px;
+  padding: 20px;
+  box-shadow: 0 4px 6px -1px rgba(231, 79, 9, 0.05);
+  max-width: 100%;
+  margin: 20px auto;
+}
+
+.diagram-title {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-bottom: 16px;
+  border-bottom: 1px solid #f1f5f9;
+  padding-bottom: 12px;
+}
+
+.diagram-title h3 {
+  margin: 4px 0 0;
+  font-size: 1.25rem;
+  color: #021324;
+}
+
+
+.diagram-caption {
+  font-size: 0.875rem;
+  color: #ec9b20;
+}
+
+/* Contenedor con desplazamiento horizontal */
+.svg-scroll {
+  width: 100%;
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+  text-align: center;
+  padding-bottom: 8px;
+}
+
+/* Imagen adaptable */
+.imagen-adaptable,
+.diagram-image {
+  display: block;
+  width: 100%;
+  max-width: 1000px;
+  height: auto;
+  margin: 0 auto;
+}
+
+/* Adaptación para celulares */
 @media (max-width: 768px) {
   .diagram-card {
     padding: 14px;
   }
 
-  /* Evita que un diagrama muy complejo se vuelva ilegible en celular */
-  .imagen-adaptable {
-    max-width: none; /* Permite que conserve un ancho legible */
-    min-width: 650px; /* Fuerza un ancho mínimo para poder leer los textos haciendo scroll */
+  .imagen-adaptable,
+  .diagram-image {
+    width: auto;
+    max-width: none;
+    min-width: 650px;
   }
 }
