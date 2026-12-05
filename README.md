@@ -4,18 +4,18 @@ Sitio académico para el **Sistema de Inscripción y Control de Membresías** de
 
 ## Abrir el sitio
 
-Abre `index.html` en un navegador. El contenido está separado en páginas independientes (`marco.html`, `investigacion.html`, `estructurado.html`, `uml.html` y `equipo.html`) y se recorre con índices y menús desplegables. El sitio no requiere instalación ni compilación.
+Abre `index.html` en un navegador. Inicio, Marco Teórico, Análisis Estructurado, Análisis Orientado a Objetos, Videos y Contactos tienen páginas propias. En el menú superior, el nombre abre la página de la sección y la flecha despliega sus subtítulos. El índice lateral muestra solo los apartados de la página abierta y sus enlaces deslizan dentro de esa misma página. El sitio no requiere instalación ni compilación.
 
 ## Publicarlo como sitio estático
 
-Sube todos los archivos HTML, `styles.css`, `script.js` y `logo-nitrofit.jpg` (recorte del logo a partir de la imagen original) a un servicio de alojamiento estático, conservando la misma estructura de carpeta. La guía del proyecto menciona la creación de un blog o sitio web y la publicación de su URL.
+Sube los seis archivos HTML de sección, `styles.css`, `script.js`, `logo-nitrofit.jpg` y `nitrofit-planes.png` a un servicio de alojamiento estático, conservando la misma estructura de carpeta. La guía del proyecto menciona la creación de un blog o sitio web y la publicación de su URL.
 
 ## Contenido
 
 - Generalidades y marco teórico.
 - Antecedentes del enfoque y conceptos del sistema.
-- Declaración de propósitos, problema por validar, árbol de problemas y árbol de objetivos.
-- Pregunta de investigación, objetivos, hipótesis de trabajo y metodología.
+- Declaración de propósitos, contexto del gimnasio, problema, árbol de problemas y árbol de objetivos.
+- Pregunta de investigación, objetivos, método y aplicación al registro de inscripciones y membresías.
 - Método, instrumentos, justificación y límites del alcance.
 - Planificación preliminar e hitos indicados por la guía.
 - Modelo ambiental y lista de eventos; DFD de contexto, nivel 1 con seis procesos y nivel 2 para pagos.
@@ -28,5 +28,5 @@ Sube todos los archivos HTML, `styles.css`, `script.js` y `logo-nitrofit.jpg` (r
 
 ## Nota académica
 
-El problema operativo, sus causas y efectos, las reglas comerciales y los requisitos son propuestas iniciales. Deben confirmarse con entrevistas, observación y revisión de registros de NitroFit antes de presentar el análisis como diagnóstico definitivo. El sexto integrante está reservado para que el equipo complete su nombre.
+La situación y las reglas funcionales se presentan según la información compartida por el dueño y el equipo. El alcance es académico y se centra en el control interno de suscripciones, membresías y pagos. El sexto integrante está reservado para que el equipo complete su nombre.
 
