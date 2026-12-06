@@ -1,4 +1,4 @@
-<!doctype html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#111315"><meta name="description" content="Análisis Estructurado del proyecto de análisis y diseño del sistema NitroFit."><title>NitroFit | Análisis Estructurado</title><link rel="icon" href="logo-nitrofit.jpg" type="image/jpeg"><link rel="stylesheet" href="styles.css"></head><body>
+<!doctype html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#111315"><meta name="description" content="Análisis Estructurado del proyecto de análisis y diseño del sistema NitroFit."><title>NitroFit | Análisis Estructurado</title><link rel="icon" href="logo-nitrofit.jpg" type="image/jpeg"><link rel="stylesheet" href="styles.css"><link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"></head><body>
     <header class="topbar" id="top">
         <a class="brand" href="index.html#inicio" title="Volver al inicio">
             <img src="logo-nitrofit.jpg" alt="Logo de Gimnasio NitroFit">
@@ -199,4 +199,45 @@
       </div>
       <div class="details-grid" id="diccionario-datos"><article><span class="tag">DICCIONARIO · DATOS PRINCIPALES</span><h3>¿Qué información se administra?</h3><ul class="data-list"><li><b>Cliente</b><span>idCliente, nombre, documento, contacto, fechaAlta, estado</span></li><li><b>Plan</b><span>idPlan, nombre, duración, precio, condiciones, estado</span></li><li><b>Membresía</b><span>idMembresia, idCliente, idPlan, inicio, vencimiento, estado</span></li><li><b>Pago</b><span>idPago, idMembresia, fechaHora, importe, medio, referencia, responsable, estado</span></li><li><b>CierreCaja</b><span>idCierre, turno, fecha, montoDeclarado, montoSistema, diferencia, responsable</span></li><li><b>Asistencia</b><span>idAsistencia, idCliente, fechaHora, entrenador, tipoMarcación</span></li></ul></article>
         <article id="especificacion-pago"><span class="tag">ESPECIFICACIÓN · PROCESO 3.0</span><h3>Registrar y controlar un pago</h3><ol class="process-steps"><li>Recepción busca la ficha y la membresía relacionada.</li><li>El sistema muestra plan, vigencia, saldo por cobrar y estado.</li><li>El personal ingresa importe, fecha, medio y referencia del cobro.</li><li>El sistema valida el importe y guarda quién registró la operación.</li><li>El pago queda asociado a la membresía y al turno de caja abierto.</li><li>Se emite un comprobante interno y se actualiza el historial.</li><li>El dueño revisa ingresos, cobros anulados y diferencias de cierre.</li></ol></article></div>
-    </section></main><footer><a class="footer-brand" href="index.html#inicio">NITRO<span>FIT</span></a><span>Proyecto académico · Gestión 2026</span><a href="equipo.html#equipo">Equipo auditor ↗</a></footer><script src="script.js"></script></body></html>
+    </section>
+      <div class="custom-footer">
+  <div class="footer-container">
+    <div class="footer-col">
+      <a class="footer-brand" href="index.html#inicio">NITRO<span>FIT</span></a>
+      <p>Tu gimnasio de confianza, comprometido con tu rendimiento y bienestar. Ofrecemos planes adaptados a tus objetivos y un espacio para entrenar al máximo.</p>
+      <div class="social-icons">
+        <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+        <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+        <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+        <a href="#" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+      </div>
+    </div>
+
+    <div class="footer-col">
+      <h4>Enlaces Rápidos</h4>
+      <ul>
+        <li><a href="index.html#inicio">Inicio</a></li>
+        <li><a href="marco.html#proyecto">Marco Teórico</a></li>
+        <li><a href="estructurado.html#estructurado">Análisis Estructurado</a></li>
+        <li><a href="uml.html#uml">Análisis O. Objetos</a></li>
+        <li><a href="videos.html#videos">Videos</a></li>
+        <li><a href="equipo.html#equipo">Contactos</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-col">
+      <h4>Contacto</h4>
+      <ul class="contact-info">
+        <li><i class="fas fa-map-marker-alt"></i> Otero de la Vega 599, La Paz</li>
+        <li><i class="fas fa-phone"></i> +591 700 00000</li>
+        <li><i class="fas fa-envelope"></i> info@nitrofit.com</li>
+        <li><i class="fas fa-clock"></i> Lun a Vie: 7:00 - 22:00 · Sáb: 9:00 - 15:00</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="footer-bottom">
+    <p>&copy; 2026 NitroFit. Todos los derechos reservados. | Proyecto de Análisis y Diseño de Sistemas</p>
+  </div>
+</div>
+      </main><footer><a class="footer-brand" href="index.html#inicio">NITRO<span>FIT</span></a><span>Proyecto académico · Gestión 2026</span><a href="equipo.html#equipo">Equipo auditor ↗</a></footer><script src="script.js"></script></body></html>
