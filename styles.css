@@ -46,17 +46,19 @@
 .top-dropdown>summary:hover,.top-dropdown[open]>summary{background:#ffffff10;border-color:#ffffff1b}
 .top-dropdown-panel{left:0}
 .top-nav-group>.top-dropdown .top-dropdown-panel{left:auto;right:0}
-/* Anula el comportamiento nativo de details y fuerza la apertura al hover */
-.top-dropdown:hover > .top-dropdown-panel,
-.top-dropdown:hover > .top-dropdown-panel > * {
-    display: block !important;
-    visibility: visible !important;
-    opacity: 1 !important;
+/* --- CÓDIGO PARA ABRIR EL MENÚ AL PASAR EL MOUSE --- */
+
+/* 1. Esto hace que el panel se abra al pasar el mouse */
+.top-dropdown:hover .top-dropdown-panel {
+    display: block !important; 
 }
 
-/* Asegura que el panel esté oculto por defecto */
-.top-dropdown .top-dropdown-panel {
-    display: none !important;
+/* 2. Esto oculta el triangulito por defecto de HTML para que se vea más limpio */
+.top-dropdown > summary {
+    list-style: none;
+}
+.top-dropdown > summary::-webkit-details-marker {
+    display: none;
 }
 @media(max-width:1050px){.top-nav-link{font-size:9px}}
 @media(max-width:850px){
