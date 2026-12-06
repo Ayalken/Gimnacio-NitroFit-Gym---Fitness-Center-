@@ -143,155 +143,158 @@
 .top-nav-link.active::after {
     width: 100%;
 }
-/* =========================================
-   FOOTER NARANJA AL FINAL DE LA PÁGINA
-   ========================================= */
-
-/* Ocultar footer viejo */
-footer:not(.main-footer) { display: none; }
-
-/* El contenedor del footer */
-.main-footer {
-    background-color: var(--orange); /* Color Naranja */
-    color: #ffffff;
-    padding: 40px 30px 20px;
-    width: 100%; /* Ocupa todo el ancho disponible */
-    margin-top: 50px; /* Separación del contenido de arriba */
-    clear: both;
-}
-
-.footer-container {
-    max-width: 1180px;
-    margin: 0 auto;
-    display: flex;
-    justify-content: space-between;
-    flex-wrap: wrap;
-    gap: 30px;
-}
-
-.footer-col { flex: 1; min-width: 200px; }
-
-.footer-brand {
-    display: inline-block;
-    font: 800 22px var(--display);
-    color: #ffffff;
-    text-decoration: none;
-    margin-bottom: 10px;
-}
-.footer-brand span { color: #17191b; }
-
-.footer-col p { font-size: 12px; line-height: 1.6; opacity: 0.95; }
-
-.footer-col h4 {
-    color: #ffffff;
-    font: 700 15px var(--display);
-    margin: 0 0 12px 0;
-}
-
-.footer-col ul { list-style: none; padding: 0; margin: 0; }
-.footer-col ul li { margin-bottom: 6px; font-size: 12px; }
-.footer-col ul a { color: #ffffff; text-decoration: none; opacity: 0.9; }
-.footer-col ul a:hover { opacity: 1; text-decoration: underline; }
-
-.footer-bottom {
-    max-width: 1180px;
-    margin: 30px auto 0;
-    padding-top: 15px;
-    border-top: 1px solid rgba(255, 255, 255, 0.3);
-    text-align: center;
-    font-size: 10px;
-}
-
-/* Ocultar el footer en la barra lateral para que no se superponga */
-.side-index ~ .main-footer {
-    display: none;
-}
 
 /* Arreglo para que el botón no se corte en la primera pantalla */
 .hero {
     padding-bottom: 50px !important; 
 }
 
+/*==============================================================*/
 /* =========================================
-   FOOTER NARANJA AL FINAL DE LA PÁGINA
+   PIE DE PÁGINA ESTILO FARMAVITAL
    ========================================= */
 
-/* Ocultar footer viejo */
-footer:not(.main-footer) { display: none; }
-
-/* El contenedor del footer */
-.main-footer {
-    background-color: var(--orange); /* Color Naranja */
-    color: #ffffff;
-    padding: 40px 30px 20px;
-    width: 100%; /* Ocupa todo el ancho disponible */
-    margin-top: 50px; /* Separación del contenido de arriba */
-    clear: both;
+.custom-footer {
+    background-color: #262a2d; /* Color gris oscuro igual a la imagen */
+    color: #aeb2b4;
+    padding: 60px 40px 20px;
+    font-family: var(--sans);
+    width: 100%;
+    position: relative;
+    z-index: 10;
 }
 
 .footer-container {
-    max-width: 1180px;
+    max-width: 1100px;
     margin: 0 auto;
-    display: flex;
-    justify-content: space-between;
-    flex-wrap: wrap;
-    gap: 30px;
+    display: grid;
+    grid-template-columns: 1.5fr 1fr 1.5fr; /* Proporción de columnas */
+    gap: 40px;
 }
 
-.footer-col { flex: 1; min-width: 200px; }
-
-.footer-brand {
+.footer-col .footer-brand {
     display: inline-block;
-    font: 800 22px var(--display);
+    font: 800 26px var(--display);
     color: #ffffff;
     text-decoration: none;
-    margin-bottom: 10px;
+    margin-bottom: 20px;
 }
-.footer-brand span { color: #17191b; }
+.footer-col .footer-brand span { color: var(--orange); }
 
-.footer-col p { font-size: 12px; line-height: 1.6; opacity: 0.95; }
+.footer-col p {
+    font-size: 13px;
+    line-height: 1.8;
+    margin-bottom: 25px;
+    color: #aeb2b4;
+}
 
 .footer-col h4 {
     color: #ffffff;
-    font: 700 15px var(--display);
-    margin: 0 0 12px 0;
+    font: 700 18px var(--display);
+    margin: 0 0 20px 0;
+    position: relative;
+    padding-bottom: 10px;
 }
 
-.footer-col ul { list-style: none; padding: 0; margin: 0; }
-.footer-col ul li { margin-bottom: 6px; font-size: 12px; }
-.footer-col ul a { color: #ffffff; text-decoration: none; opacity: 0.9; }
-.footer-col ul a:hover { opacity: 1; text-decoration: underline; }
+/* La línea naranja debajo de los títulos */
+.footer-col h4::after {
+    content: '';
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    width: 40px;
+    height: 2px;
+    background-color: var(--orange);
+}
 
+.footer-col ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.footer-col ul li {
+    margin-bottom: 12px;
+    font-size: 13px;
+    color: #aeb2b4;
+}
+
+.footer-col ul a {
+    color: #aeb2b4;
+    text-decoration: none;
+    transition: color 0.2s;
+}
+
+.footer-col ul a:hover {
+    color: var(--orange);
+}
+
+/* Iconos de contacto */
+.contact-info li {
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+}
+.contact-info i {
+    color: #aeb2b4;
+    margin-top: 4px;
+}
+
+/* Iconos de Redes Sociales */
+.social-icons {
+    display: flex;
+    gap: 12px;
+}
+
+.social-icons a {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 38px;
+    height: 38px;
+    background-color: #3a3f43; /* Fondo gris claro */
+    color: #ffffff;
+    border-radius: 50%;
+    text-decoration: none;
+    font-size: 16px;
+    transition: background-color 0.3s ease, transform 0.2s;
+}
+
+.social-icons a:hover {
+    background-color: var(--orange);
+    transform: translateY(-3px);
+}
+
+/* Línea inferior y Copyright */
 .footer-bottom {
-    max-width: 1180px;
-    margin: 30px auto 0;
-    padding-top: 15px;
-    border-top: 1px solid rgba(255, 255, 255, 0.3);
+    max-width: 1100px;
+    margin: 40px auto 0;
+    padding-top: 20px;
+    border-top: 1px solid #3a3f43;
     text-align: center;
-    font-size: 10px;
 }
 
-/* Ocultar el footer en la barra lateral para que no se superponga */
-.side-index ~ .main-footer {
-    display: none;
+.footer-bottom p {
+    font-size: 12px;
+    color: #888e90;
+    margin: 0;
 }
 
 /* =========================================
-   AJUSTE CRÍTICO PARA TU DISEÑO
+   AJUSTE PARA QUE NO SE TAPE CON TU MENÚ
    ========================================= */
-/* Como tu página tiene un scroll interno, hacemos que el main ocupe el 100% 
-   y el footer se empuje al final del scroll. */
+/* Le damos un margen superior para que no se pegue al contenido */
 #contenido {
-    display: flex;
-    flex-direction: column;
-    min-height: calc(100vh - 76px); /* Ajusta según el alto de tu barra superior */
+    margin-bottom: 0; 
 }
 
-#contenido > section {
-    flex-grow: 1; /* Esto empuja el footer hacia abajo */
+/* Responsive para celulares */
+@media (max-width: 850px) {
+    .custom-footer { padding: 40px 20px 20px; }
+    .footer-container { grid-template-columns: 1fr; gap: 30px; }
+    .footer-col h4::after { left: 50%; transform: translateX(-50%); }
+    .footer-col { text-align: center; }
+    .social-icons { justify-content: center; }
+    .contact-info li { justify-content: center; }
 }
 
-/* Arreglo para que el botón no se corte en la primera pantalla */
-.hero {
-    padding-bottom: 50px !important; 
-}
