@@ -213,6 +213,70 @@ footer:not(.main-footer) { display: none; }
 }
 
 /* =========================================
+   FOOTER NARANJA AL FINAL DE LA PÁGINA
+   ========================================= */
+
+/* Ocultar footer viejo */
+footer:not(.main-footer) { display: none; }
+
+/* El contenedor del footer */
+.main-footer {
+    background-color: var(--orange); /* Color Naranja */
+    color: #ffffff;
+    padding: 40px 30px 20px;
+    width: 100%; /* Ocupa todo el ancho disponible */
+    margin-top: 50px; /* Separación del contenido de arriba */
+    clear: both;
+}
+
+.footer-container {
+    max-width: 1180px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 30px;
+}
+
+.footer-col { flex: 1; min-width: 200px; }
+
+.footer-brand {
+    display: inline-block;
+    font: 800 22px var(--display);
+    color: #ffffff;
+    text-decoration: none;
+    margin-bottom: 10px;
+}
+.footer-brand span { color: #17191b; }
+
+.footer-col p { font-size: 12px; line-height: 1.6; opacity: 0.95; }
+
+.footer-col h4 {
+    color: #ffffff;
+    font: 700 15px var(--display);
+    margin: 0 0 12px 0;
+}
+
+.footer-col ul { list-style: none; padding: 0; margin: 0; }
+.footer-col ul li { margin-bottom: 6px; font-size: 12px; }
+.footer-col ul a { color: #ffffff; text-decoration: none; opacity: 0.9; }
+.footer-col ul a:hover { opacity: 1; text-decoration: underline; }
+
+.footer-bottom {
+    max-width: 1180px;
+    margin: 30px auto 0;
+    padding-top: 15px;
+    border-top: 1px solid rgba(255, 255, 255, 0.3);
+    text-align: center;
+    font-size: 10px;
+}
+
+/* Ocultar el footer en la barra lateral para que no se superponga */
+.side-index ~ .main-footer {
+    display: none;
+}
+
+/* =========================================
    AJUSTE CRÍTICO PARA TU DISEÑO
    ========================================= */
 /* Como tu página tiene un scroll interno, hacemos que el main ocupe el 100% 
@@ -227,3 +291,7 @@ footer:not(.main-footer) { display: none; }
     flex-grow: 1; /* Esto empuja el footer hacia abajo */
 }
 
+/* Arreglo para que el botón no se corte en la primera pantalla */
+.hero {
+    padding-bottom: 50px !important; 
+}
