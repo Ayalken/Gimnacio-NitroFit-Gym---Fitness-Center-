@@ -151,60 +151,57 @@
 
 /*==============================================================*/
 /* =========================================
-   PIE DE PÁGINA (DENTRO DEL SCROLL)
+   FOOTER FIJO AL PIE (SIN TAPAR EL TEXTO)
    ========================================= */
 
-/* 1. Hacemos que el contenedor principal use Flexbox */
-#contenido {
-    display: flex;
-    flex-direction: column;
-}
-
-/* 2. La última sección antes del footer crece para empujar el footer al final */
-#contenido > section:last-of-type {
-    flex-grow: 1; 
-}
-
-/* 3. El Footer */
+/* 1. El footer va a lo ancho de la zona de contenido (a la derecha del menú) */
 .custom-footer {
+    position: fixed;       /* Lo fija en la pantalla */
+    bottom: 0;             /* Pegado abajo */
+    left: 260px;           /* Respeta el ancho del menú izquierdo */
+    right: 0;              /* Llega al borde derecho */
     background-color: #262a2d;
     color: #aeb2b4;
-    padding: 60px 40px 20px;
+    padding: 40px 40px 20px;
     font-family: var(--sans);
-    width: 100%;
-    margin-top: 60px; /* Separación del contenido de arriba */
+    z-index: 50;           /* Asegura que se vea por encima del contenido */
+    box-shadow: 0 -4px 15px rgba(0,0,0,0.2); /* Sombra para separarlo */
+}
+
+/* 2. TRUCO MAESTRO: Dale un margen gigante al contenido para que el scroll 
+      llegue hasta arriba del footer y no se tape la información */
+#contenido {
+    padding-bottom: 300px !important; /* Ajusta este número si tu footer es muy alto */
 }
 
 .footer-container {
     max-width: 1100px;
     margin: 0 auto;
-    display: grid;
-    grid-template-columns: 1.5fr 1fr 1.5fr;
-    gap: 40px;
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 30px;
 }
+
+.footer-col { flex: 1; min-width: 200px; }
 
 .footer-col .footer-brand {
     display: inline-block;
-    font: 800 26px var(--display);
+    font: 800 24px var(--display);
     color: #ffffff;
     text-decoration: none;
-    margin-bottom: 20px;
+    margin-bottom: 15px;
 }
 .footer-col .footer-brand span { color: var(--orange); }
 
-.footer-col p {
-    font-size: 13px;
-    line-height: 1.8;
-    margin-bottom: 25px;
-    color: #aeb2b4;
-}
+.footer-col p { font-size: 12px; line-height: 1.7; margin-bottom: 20px; }
 
 .footer-col h4 {
     color: #ffffff;
-    font: 700 18px var(--display);
-    margin: 0 0 20px 0;
+    font: 700 16px var(--display);
+    margin: 0 0 15px 0;
     position: relative;
-    padding-bottom: 10px;
+    padding-bottom: 8px;
 }
 
 .footer-col h4::after {
@@ -212,52 +209,48 @@
     position: absolute;
     left: 0;
     bottom: 0;
-    width: 40px;
+    width: 35px;
     height: 2px;
     background-color: var(--orange);
 }
 
 .footer-col ul { list-style: none; padding: 0; margin: 0; }
-.footer-col ul li { margin-bottom: 12px; font-size: 13px; color: #aeb2b4; }
+.footer-col ul li { margin-bottom: 10px; font-size: 12px; }
 .footer-col ul a { color: #aeb2b4; text-decoration: none; transition: color 0.2s; }
 .footer-col ul a:hover { color: var(--orange); }
 
-.contact-info li { display: flex; align-items: flex-start; gap: 12px; }
+.contact-info li { display: flex; align-items: flex-start; gap: 10px; }
 .contact-info i { color: #aeb2b4; margin-top: 4px; }
 
 /* Iconos Redes */
-.social-icons { display: flex; gap: 12px; }
+.social-icons { display: flex; gap: 10px; }
 .social-icons a {
     display: flex; align-items: center; justify-content: center;
-    width: 38px; height: 38px; background-color: #3a3f43;
-    color: #ffffff; border-radius: 50%; text-decoration: none; font-size: 16px;
+    width: 34px; height: 34px; background-color: #3a3f43;
+    color: #ffffff; border-radius: 50%; text-decoration: none; font-size: 14px;
     transition: background-color 0.3s ease, transform 0.2s;
 }
-.social-icons a:hover { background-color: var(--orange); transform: translateY(-3px); }
+.social-icons a:hover { background-color: var(--orange); transform: translateY(-2px); }
 
 /* Copyright */
 .footer-bottom {
-    max-width: 1100px; margin: 40px auto 0; padding-top: 20px;
+    max-width: 1100px; margin: 30px auto 0; padding-top: 15px;
     border-top: 1px solid #3a3f43; text-align: center;
 }
-.footer-bottom p { font-size: 12px; color: #888e90; margin: 0; }
+.footer-bottom p { font-size: 11px; color: #888e90; margin: 0; }
 
-@media (max-width: 850px) {
-    .custom-footer { padding: 40px 20px 20px; }
-    .footer-container { grid-template-columns: 1fr; gap: 30px; }
-    .footer-col h4::after { left: 50%; transform: translateX(-50%); }
-    .footer-col { text-align: center; }
-    .social-icons { justify-content: center; }
-    .contact-info li { justify-content: center; }
+/* 3. Ajustes para pantallas chicas */
+@media (max-width: 1050px) {
+    .custom-footer { left: 230px; }
 }
 
-/* Responsive para celulares */
 @media (max-width: 850px) {
-    .custom-footer { padding: 40px 20px 20px; }
-    .footer-container { grid-template-columns: 1fr; gap: 30px; }
-    .footer-col h4::after { left: 50%; transform: translateX(-50%); }
-    .footer-col { text-align: center; }
-    .social-icons { justify-content: center; }
-    .contact-info li { justify-content: center; }
+    .custom-footer {
+        left: 0; /* Ocupa toda la pantalla en celular */
+        padding: 30px 20px 15px;
+        max-height: 50vh; /* Evita que el footer ocupe toda la pantalla */
+        overflow-y: auto;
+    }
+    .footer-container { flex-direction: column; gap: 20px; }
+    #contenido { padding-bottom: 450px !important; }
 }
-
