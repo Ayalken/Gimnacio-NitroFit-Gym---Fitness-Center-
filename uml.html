@@ -1,11 +1,88 @@
-<!doctype html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#111315"><meta name="description" content="Análisis Orientado a Objetos del proyecto de análisis y diseño del sistema NitroFit."><title>NitroFit | Análisis Orientado a Objetos</title><link rel="icon" href="logo-nitrofit.jpg" type="image/jpeg"><link rel="stylesheet" href="styles.css"></head><body><header class="topbar" id="top"><a class="brand" href="index.html#inicio" title="Volver al inicio"><img src="logo-nitrofit.jpg" alt="Logo de Gimnasio NitroFit"><span><b>NITRO<span>FIT</span></b><small>GYM &amp; FITNESS CENTER</small></span></a><button class="menu-toggle" aria-expanded="false" aria-controls="top-nav" title="Mostrar navegación">Secciones <span>☰</span></button><nav id="top-nav" aria-label="Secciones principales">
-<div class="top-nav-group"><a class="top-nav-link" href="index.html#inicio" title="Abrir página: INICIO">INICIO</a><details class="top-dropdown"><summary aria-label="Desplegar apartados de INICIO" title="Mostrar subtítulos">⌄</summary><div class="top-dropdown-panel"><a href="index.html#inicio">Abrir Inicio</a><a href="index.html#indice-general">Resumen del proyecto</a><a href="index.html#oferta-gimnasio">Planes y horarios</a></div></details></div>
-<div class="top-nav-group"><a class="top-nav-link" href="marco.html#proyecto" title="Abrir página: MARCO TEÓRICO">MARCO TEÓRICO</a><details class="top-dropdown"><summary aria-label="Desplegar apartados de MARCO TEÓRICO" title="Mostrar subtítulos">⌄</summary><div class="top-dropdown-panel"><a href="marco.html#proyecto">Generalidades del proyecto</a><a href="marco.html#antecedentes">Antecedentes y conceptos</a><a href="marco.html#aplicacion-fitness">Aplicación en Fitness</a><a href="marco.html#situacion">Situación y problema</a><a href="marco.html#arbol-problemas">Árbol de problemas</a><a href="marco.html#objetivos">Objetivos</a><a href="marco.html#metodo">Método y alcance</a><a href="marco.html#planificacion">Planificación</a></div></details></div>
-<div class="top-nav-group"><a class="top-nav-link" href="estructurado.html#estructurado" title="Abrir página: ANÁLISIS ESTRUCTURADO">ANÁLISIS ESTRUCTURADO</a><details class="top-dropdown"><summary aria-label="Desplegar apartados de ANÁLISIS ESTRUCTURADO" title="Mostrar subtítulos">⌄</summary><div class="top-dropdown-panel"><a href="estructurado.html#estructurado">Abrir Análisis Estructurado</a><a href="estructurado.html#orientacion-dfd">Cómo leer los diagramas</a><a href="estructurado.html#ambiente">Modelo ambiental</a><a href="estructurado.html#eventos">Lista de eventos</a><a href="estructurado.html#dfd-contexto">DFD, nivel 0</a><a href="estructurado.html#dfd-nivel1">DFD, nivel 1</a><a href="estructurado.html#dfd-nivel2">DFD, nivel 2</a><a href="estructurado.html#catalogo-procesos">Catálogo de procesos</a><a href="estructurado.html#diccionario-datos">Diccionario de datos</a><a href="estructurado.html#especificacion-pago">Proceso de pago</a></div></details></div>
-<div class="top-nav-group"><a class="top-nav-link" href="uml.html#uml" title="Abrir página: ANÁLISIS O. OBJETOS">ANÁLISIS O. OBJETOS</a><details class="top-dropdown"><summary aria-label="Desplegar apartados de ANÁLISIS O. OBJETOS" title="Mostrar subtítulos">⌄</summary><div class="top-dropdown-panel"><a href="uml.html#uml">Abrir Análisis Orientado a Objetos</a><a href="uml.html#principios">Conceptos y principios</a><a href="uml.html#casos-uso">Casos de uso</a><a href="uml.html#clases">Diagrama de clases</a><a href="uml.html#secuencia">Diagrama de secuencia</a><a href="uml.html#requisitos">Requisitos</a></div></details></div>
-<div class="top-nav-group"><a class="top-nav-link" href="videos.html#videos" title="Abrir página: VIDEOS">VIDEOS</a><details class="top-dropdown"><summary aria-label="Desplegar apartados de VIDEOS" title="Mostrar subtítulos">⌄</summary><div class="top-dropdown-panel"><a href="videos.html#videos">Abrir sección de Videos</a><a href="videos.html#contenido-video">Espacio para agregar videos</a></div></details></div>
-<div class="top-nav-group"><a class="top-nav-link" href="equipo.html#equipo" title="Abrir página: CONTACTOS">CONTACTOS</a><details class="top-dropdown"><summary aria-label="Desplegar apartados de CONTACTOS" title="Mostrar subtítulos">⌄</summary><div class="top-dropdown-panel"><a href="equipo.html#equipo">Equipo auditor</a><a href="equipo.html#team-location">Ubicación del gimnasio</a><a href="equipo.html#cierre">Cierre del proyecto</a></div></details></div>
-</nav></header><aside class="side-index" aria-label="Índice de esta página"><button class="index-toggle" aria-expanded="true" aria-controls="side-index-links">Índice de esta página <span>⌄</span></button><div class="side-index-heading"><span class="tag">ÍNDICE</span><b>Análisis Orientado a Objetos</b><small>Elige un apartado para deslizarte a esa sección</small></div><nav id="side-index-links" aria-label="Subtítulos de esta página"><a href="#principios" title="Deslizar a Conceptos y principios"><span>01</span>Conceptos y principios</a><a href="#casos-uso" title="Deslizar a Casos de uso"><span>02</span>Casos de uso</a><a href="#clases" title="Deslizar a Diagrama de clases"><span>03</span>Diagrama de clases</a><a href="#secuencia" title="Deslizar a Diagrama de secuencia"><span>04</span>Diagrama de secuencia</a><a href="#requisitos" title="Deslizar a Requisitos"><span>05</span>Requisitos</a></nav><div class="side-index-note">Todos los apartados de Análisis Orientado a Objetos están en esta página.</div></aside><main id="contenido"><section class="section uml-section" id="uml">
+<!doctype html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#111315"><meta name="description" content="Análisis Orientado a Objetos del proyecto de análisis y diseño del sistema NitroFit."><title>NitroFit | Análisis Orientado a Objetos</title><link rel="icon" href="logo-nitrofit.jpg" type="image/jpeg"><link rel="stylesheet" href="styles.css"></head><body>
+    <header class="topbar" id="top">
+        <a class="brand" href="index.html#inicio" title="Volver al inicio">
+            <img src="logo-nitrofit.jpg" alt="Logo de Gimnasio NitroFit">
+            <span><b>NITRO<span>FIT</span></b><small>GYM &amp; FITNESS CENTER</small></span>
+        </a>
+        <button class="menu-toggle" aria-expanded="false" aria-controls="top-nav" title="Mostrar navegación">Secciones <span>☰</span></button>
+        
+        <nav id="top-nav" aria-label="Secciones principales">
+            <!-- BOTÓN 1: INICIO -->
+            <div class="top-nav-group">
+                <a class="top-nav-link" href="index.html#inicio" title="Abrir página: INICIO">INICIO</a>
+                <div class="top-dropdown-panel">
+                    <a href="index.html#inicio">Abrir Inicio</a>
+                    <a href="index.html#indice-general">Resumen del proyecto</a>
+                    <a href="index.html#oferta-gimnasio">Planes y horarios</a>
+                </div>
+            </div>
+
+            <!-- BOTÓN 2: MARCO TEÓRICO -->
+            <div class="top-nav-group">
+                <a class="top-nav-link" href="marco.html#proyecto" title="Abrir página: MARCO TEÓRICO">MARCO TEÓRICO</a>
+                <div class="top-dropdown-panel">
+                    <a href="marco.html#proyecto">Generalidades del proyecto</a>
+                    <a href="marco.html#antecedentes">Antecedentes y conceptos</a>
+                    <a href="marco.html#aplicacion-fitness">Aplicación en Fitness</a>
+                    <a href="marco.html#situacion">Situación y problema</a>
+                    <a href="marco.html#arbol-problemas">Árbol de problemas</a>
+                    <a href="marco.html#objetivos">Objetivos</a>
+                    <a href="marco.html#metodo">Método y alcance</a>
+                    <a href="marco.html#planificacion">Planificación</a>
+                </div>
+            </div>
+
+            <!-- BOTÓN 3: ANÁLISIS ESTRUCTURADO -->
+            <div class="top-nav-group">
+                <a class="top-nav-link" href="estructurado.html#estructurado" title="Abrir página: ANÁLISIS ESTRUCTURADO">ANÁLISIS ESTRUCTURADO</a>
+                <div class="top-dropdown-panel">
+                    <a href="estructurado.html#estructurado">Abrir Análisis Estructurado</a>
+                    <a href="estructurado.html#orientacion-dfd">Cómo leer los diagramas</a>
+                    <a href="estructurado.html#ambiente">Modelo ambiental</a>
+                    <a href="estructurado.html#eventos">Lista de eventos</a>
+                    <a href="estructurado.html#dfd-contexto">DFD, nivel 0</a>
+                    <a href="estructurado.html#dfd-nivel1">DFD, nivel 1</a>
+                    <a href="estructurado.html#dfd-nivel2">DFD, nivel 2</a>
+                    <a href="estructurado.html#catalogo-procesos">Catálogo de procesos</a>
+                    <a href="estructurado.html#diccionario-datos">Diccionario de datos</a>
+                    <a href="estructurado.html#especificacion-pago">Proceso de pago</a>
+                </div>
+            </div>
+
+            <!-- BOTÓN 4: ANÁLISIS O. OBJETOS -->
+            <div class="top-nav-group">
+                <a class="top-nav-link" href="uml.html#uml" title="Abrir página: ANÁLISIS O. OBJETOS">ANÁLISIS O. OBJETOS</a>
+                <div class="top-dropdown-panel">
+                    <a href="uml.html#uml">Abrir Análisis Orientado a Objetos</a>
+                    <a href="uml.html#principios">Conceptos y principios</a>
+                    <a href="uml.html#casos-uso">Casos de uso</a>
+                    <a href="uml.html#clases">Diagrama de clases</a>
+                    <a href="uml.html#secuencia">Diagrama de secuencia</a>
+                    <a href="uml.html#requisitos">Requisitos</a>
+                </div>
+            </div>
+
+            <!-- BOTÓN 5: VIDEOS -->
+            <div class="top-nav-group">
+                <a class="top-nav-link" href="videos.html#videos" title="Abrir página: VIDEOS">VIDEOS</a>
+                <div class="top-dropdown-panel">
+                    <a href="videos.html#videos">Abrir sección de Videos</a>
+                    <a href="videos.html#contenido-video">Espacio para agregar videos</a>
+                </div>
+            </div>
+
+            <!-- BOTÓN 6: CONTACTOS -->
+            <div class="top-nav-group">
+                <a class="top-nav-link" href="equipo.html#equipo" title="Abrir página: CONTACTOS">CONTACTOS</a>
+                <div class="top-dropdown-panel">
+                    <a href="equipo.html#equipo">Equipo auditor</a>
+                    <a href="equipo.html#team-location">Ubicación del gimnasio</a>
+                    <a href="equipo.html#cierre">Cierre del proyecto</a>
+                </div>
+            </div>
+        </nav>
+    </header>      
+      <aside class="side-index" aria-label="Índice de esta página"><button class="index-toggle" aria-expanded="true" aria-controls="side-index-links">Índice de esta página <span>⌄</span></button><div class="side-index-heading"><span class="tag">ÍNDICE</span><b>Análisis Orientado a Objetos</b><small>Elige un apartado para deslizarte a esa sección</small></div><nav id="side-index-links" aria-label="Subtítulos de esta página"><a href="#principios" title="Deslizar a Conceptos y principios"><span>01</span>Conceptos y principios</a><a href="#casos-uso" title="Deslizar a Casos de uso"><span>02</span>Casos de uso</a><a href="#clases" title="Deslizar a Diagrama de clases"><span>03</span>Diagrama de clases</a><a href="#secuencia" title="Deslizar a Diagrama de secuencia"><span>04</span>Diagrama de secuencia</a><a href="#requisitos" title="Deslizar a Requisitos"><span>05</span>Requisitos</a></nav><div class="side-index-note">Todos los apartados de Análisis Orientado a Objetos están en esta página.</div></aside><main id="contenido"><section class="section uml-section" id="uml">
       <div class="section-heading"><p class="eyebrow orange-text">06 / ANÁLISIS ORIENTADO A OBJETOS</p><h2>Los actores, las clases<br><em>y sus interacciones.</em></h2><p>UML es un conjunto de diagramas para explicar cómo se usa y cómo se organiza un sistema. Aquí cada ejemplo se relaciona con las inscripciones y membresías de NitroFit.</p></div>
       <div class="uml-context"><span class="tag">EJEMPLO EN EL GIMNASIO</span><p>Cuando recepción crea una membresía, el sistema relaciona una ficha de cliente con un plan y guarda las fechas del servicio. El pago se asocia a esa membresía. Así los datos no quedan aislados y el dueño puede consultar el historial completo.</p></div>
       <div class="oop-intro" id="principios"><div class="oop-definitions"><article><h3>Clases</h3><p>Plantillas que definen datos y comportamientos comunes. Ejemplo: <b>Membresía</b> organiza las fechas y el estado de cada suscripción.</p></article><article><h3>Objetos</h3><p>Instancias concretas creadas a partir de una clase. Ejemplo: la membresía mensual activa de una persona es un objeto Membresía.</p></article><article><h3>Atributos</h3><p>Datos que describen el estado de cada objeto. En una membresía: fecha de inicio, fecha de vencimiento y estado.</p></article><article><h3>Métodos</h3><p>Acciones que un objeto puede realizar. Por ejemplo, comprobar si la fecha actual está dentro de la vigencia.</p></article></div>
