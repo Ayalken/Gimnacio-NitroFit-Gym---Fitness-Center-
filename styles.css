@@ -145,22 +145,19 @@
 }
 
 /* =========================================
-   FOOTER NARANJA AL FINAL DE LA PÁGINA
+   FOOTER NARANJA AL FINAL DEL SCROLL
    ========================================= */
 
-/* Ocultar footer viejo */
-footer:not(.main-footer) { display: none; }
-
-/* El contenedor del footer */
+/* 1. El footer ahora se comporta como un bloque normal al final del contenido */
 .main-footer {
-    background-color: var(--orange); /* Color Naranja */
+    background-color: var(--orange);
     color: #ffffff;
-    padding: 40px 30px 20px;
-    width: 100%; /* Ocupa todo el ancho disponible */
-    margin-top: 50px; /* Separación del contenido de arriba */
-    clear: both;
+    padding: 50px 30px 20px;
+    width: 100%;
+    margin-top: 60px; /* Separación del contenido anterior */
 }
 
+/* 2. Columnas */
 .footer-container {
     max-width: 1180px;
     margin: 0 auto;
@@ -170,60 +167,85 @@ footer:not(.main-footer) { display: none; }
     gap: 30px;
 }
 
-.footer-col { flex: 1; min-width: 200px; }
+.footer-col { flex: 1; min-width: 220px; }
 
 .footer-brand {
     display: inline-block;
-    font: 800 22px var(--display);
+    font: 800 24px var(--display);
     color: #ffffff;
     text-decoration: none;
     margin-bottom: 10px;
 }
-.footer-brand span { color: #17191b; }
+.footer-brand span { color: #17191b; } /* FIT en oscuro */
 
-.footer-col p { font-size: 12px; line-height: 1.6; opacity: 0.95; }
+.footer-col p { font-size: 12px; line-height: 1.7; opacity: 0.95; margin-bottom: 15px; }
 
 .footer-col h4 {
     color: #ffffff;
-    font: 700 15px var(--display);
-    margin: 0 0 12px 0;
+    font: 700 16px var(--display);
+    margin: 0 0 15px 0;
 }
 
+/* Listas y Enlaces */
 .footer-col ul { list-style: none; padding: 0; margin: 0; }
-.footer-col ul li { margin-bottom: 6px; font-size: 12px; }
-.footer-col ul a { color: #ffffff; text-decoration: none; opacity: 0.9; }
+.footer-col ul li { margin-bottom: 8px; font-size: 12px; }
+.footer-col ul a { color: #ffffff; text-decoration: none; opacity: 0.9; transition: opacity 0.2s; }
 .footer-col ul a:hover { opacity: 1; text-decoration: underline; }
 
+/* 3. Iconos de Redes Sociales */
+.social-icons {
+    display: flex;
+    gap: 10px;
+    margin-top: 15px;
+}
+
+.social-icons a {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 32px;
+    height: 32px;
+    background-color: rgba(255, 255, 255, 0.2); /* Fondo semitransparente */
+    color: #ffffff;
+    border-radius: 50%;
+    text-decoration: none;
+    font-size: 12px;
+    font-weight: bold;
+    transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+.social-icons a:hover {
+    background-color: #ffffff;
+    color: var(--orange);
+    transform: translateY(-3px);
+}
+
+/* 4. Copyright al fondo */
 .footer-bottom {
     max-width: 1180px;
-    margin: 30px auto 0;
-    padding-top: 15px;
+    margin: 40px auto 0;
+    padding-top: 20px;
     border-top: 1px solid rgba(255, 255, 255, 0.3);
     text-align: center;
-    font-size: 10px;
+    font-size: 11px;
 }
 
-/* Ocultar el footer en la barra lateral para que no se superponga */
-.side-index ~ .main-footer {
-    display: none;
-}
-
-/* =========================================
-   AJUSTE CRÍTICO PARA TU DISEÑO
-   ========================================= */
-/* Como tu página tiene un scroll interno, hacemos que el main ocupe el 100% 
-   y el footer se empuje al final del scroll. */
+/* 5. Ajustes para tu estructura (Muy importante) */
+/* Hacemos que el contenedor del contenido empuje el footer al fondo naturalmente */
 #contenido {
     display: flex;
     flex-direction: column;
-    min-height: calc(100vh - 76px); /* Ajusta según el alto de tu barra superior */
+    min-height: calc(100vh - 76px);
 }
 
-#contenido > section {
-    flex-grow: 1; /* Esto empuja el footer hacia abajo */
+/* La última sección crece para empujar el footer hacia abajo */
+#contenido > section:last-of-type {
+    flex-grow: 1; 
 }
 
-/* Arreglo para que el botón no se corte en la primera pantalla */
-.hero {
-    padding-bottom: 50px !important; 
+/* Ajuste para celulares */
+@media (max-width: 850px) {
+    .main-footer { padding: 40px 20px 20px; margin-top: 40px; }
+    .footer-container { flex-direction: column; gap: 20px; }
+    #contenido { min-height: calc(100vh - 66px); }
 }
