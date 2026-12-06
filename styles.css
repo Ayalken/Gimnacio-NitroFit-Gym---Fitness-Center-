@@ -136,6 +136,14 @@
     transition: background 0.2s ease, color 0.2s ease;
 }
 
+/* Línea naranja fija para el botón de la página actual */
+.top-nav-link.active {
+    color: var(--orange);
+}
+.top-nav-link.active::after {
+    width: 100%;
+}
+
 .top-dropdown-panel a:hover {
     background-color: #ffffff10;
     color: #ff9955;
