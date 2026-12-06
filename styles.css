@@ -151,27 +151,36 @@
 
 /*==============================================================*/
 /* =========================================
-   FOOTER FIJO AL PIE (SIN TAPAR EL TEXTO)
+   SOLUCIÓN DEFINITIVA: SCROLL Y FOOTER
    ========================================= */
 
-/* 1. El footer va a lo ancho de la zona de contenido (a la derecha del menú) */
-.custom-footer {
-    position: fixed;       /* Lo fija en la pantalla */
-    bottom: 0;             /* Pegado abajo */
-    left: 260px;           /* Respeta el ancho del menú izquierdo */
-    right: 0;              /* Llega al borde derecho */
-    background-color: #262a2d;
-    color: #aeb2b4;
-    padding: 40px 40px 20px;
-    font-family: var(--sans);
-    z-index: 50;           /* Asegura que se vea por encima del contenido */
-    box-shadow: 0 -4px 15px rgba(0,0,0,0.2); /* Sombra para separarlo */
+/* 1. Quitamos el scroll atrapado del contenido para que la página entera baje */
+body {
+    overflow: auto !important; /* La página entera ahora hace scroll */
+    height: auto !important;
 }
 
-/* 2. TRUCO MAESTRO: Dale un margen gigante al contenido para que el scroll 
-      llegue hasta arriba del footer y no se tape la información */
 #contenido {
-    padding-bottom: 300px !important; /* Ajusta este número si tu footer es muy alto */
+    position: static !important; /* Quitamos el fixed de tu CSS original */
+    margin-left: 260px !important; /* Dejamos el espacio del índice izquierdo */
+    margin-top: 76px !important; /* Dejamos el espacio del menú superior */
+    min-height: calc(100vh - 76px) !important;
+    overflow: visible !important;
+    display: flex;
+    flex-direction: column;
+}
+
+/* 2. El Footer: Como ya no es fixed, fluye naturalmente al final */
+.custom-footer {
+    position: relative;
+    width: 100%;
+    background-color: #262a2d;
+    color: #aeb2b4;
+    padding: 60px 40px 20px;
+    font-family: var(--sans);
+    box-sizing: border-box;
+    margin-left: 260px; /* Respeta el ancho del menú izquierdo */
+    width: calc(100% - 260px); /* Ocupa el resto del ancho */
 }
 
 .footer-container {
@@ -239,18 +248,17 @@
 }
 .footer-bottom p { font-size: 11px; color: #888e90; margin: 0; }
 
-/* 3. Ajustes para pantallas chicas */
+/* 3. Ajustes para pantallas chicas (celulares y tablets) */
 @media (max-width: 1050px) {
-    .custom-footer { left: 230px; }
+    #contenido { margin-left: 230px !important; }
+    .custom-footer { margin-left: 230px; width: calc(100% - 230px); }
 }
 
 @media (max-width: 850px) {
-    .custom-footer {
-        left: 0; /* Ocupa toda la pantalla en celular */
-        padding: 30px 20px 15px;
-        max-height: 50vh; /* Evita que el footer ocupe toda la pantalla */
-        overflow-y: auto;
-    }
-    .footer-container { flex-direction: column; gap: 20px; }
-    #contenido { padding-bottom: 450px !important; }
+    #contenido { margin-left: 0 !important; margin-top: 66px !important; }
+    .custom-footer { margin-left: 0; width: 100%; padding: 30px 20px 15px; }
+    .footer-container { flex-direction: column; gap: 20px; text-align: center; }
+    .footer-col h4::after { left: 50%; transform: translateX(-50%); }
+    .social-icons { justify-content: center; }
+    .contact-info li { justify-content: center; }
 }
