@@ -151,24 +151,35 @@
 
 /*==============================================================*/
 /* =========================================
-   PIE DE PÁGINA ESTILO FARMAVITAL
+   PIE DE PÁGINA (DENTRO DEL SCROLL)
    ========================================= */
 
+/* 1. Hacemos que el contenedor principal use Flexbox */
+#contenido {
+    display: flex;
+    flex-direction: column;
+}
+
+/* 2. La última sección antes del footer crece para empujar el footer al final */
+#contenido > section:last-of-type {
+    flex-grow: 1; 
+}
+
+/* 3. El Footer */
 .custom-footer {
-    background-color: #262a2d; /* Color gris oscuro igual a la imagen */
+    background-color: #262a2d;
     color: #aeb2b4;
     padding: 60px 40px 20px;
     font-family: var(--sans);
     width: 100%;
-    position: relative;
-    z-index: 10;
+    margin-top: 60px; /* Separación del contenido de arriba */
 }
 
 .footer-container {
     max-width: 1100px;
     margin: 0 auto;
     display: grid;
-    grid-template-columns: 1.5fr 1fr 1.5fr; /* Proporción de columnas */
+    grid-template-columns: 1.5fr 1fr 1.5fr;
     gap: 40px;
 }
 
@@ -196,7 +207,6 @@
     padding-bottom: 10px;
 }
 
-/* La línea naranja debajo de los títulos */
 .footer-col h4::after {
     content: '';
     position: absolute;
@@ -207,85 +217,38 @@
     background-color: var(--orange);
 }
 
-.footer-col ul {
-    list-style: none;
-    padding: 0;
-    margin: 0;
-}
+.footer-col ul { list-style: none; padding: 0; margin: 0; }
+.footer-col ul li { margin-bottom: 12px; font-size: 13px; color: #aeb2b4; }
+.footer-col ul a { color: #aeb2b4; text-decoration: none; transition: color 0.2s; }
+.footer-col ul a:hover { color: var(--orange); }
 
-.footer-col ul li {
-    margin-bottom: 12px;
-    font-size: 13px;
-    color: #aeb2b4;
-}
+.contact-info li { display: flex; align-items: flex-start; gap: 12px; }
+.contact-info i { color: #aeb2b4; margin-top: 4px; }
 
-.footer-col ul a {
-    color: #aeb2b4;
-    text-decoration: none;
-    transition: color 0.2s;
-}
-
-.footer-col ul a:hover {
-    color: var(--orange);
-}
-
-/* Iconos de contacto */
-.contact-info li {
-    display: flex;
-    align-items: flex-start;
-    gap: 12px;
-}
-.contact-info i {
-    color: #aeb2b4;
-    margin-top: 4px;
-}
-
-/* Iconos de Redes Sociales */
-.social-icons {
-    display: flex;
-    gap: 12px;
-}
-
+/* Iconos Redes */
+.social-icons { display: flex; gap: 12px; }
 .social-icons a {
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    width: 38px;
-    height: 38px;
-    background-color: #3a3f43; /* Fondo gris claro */
-    color: #ffffff;
-    border-radius: 50%;
-    text-decoration: none;
-    font-size: 16px;
+    display: flex; align-items: center; justify-content: center;
+    width: 38px; height: 38px; background-color: #3a3f43;
+    color: #ffffff; border-radius: 50%; text-decoration: none; font-size: 16px;
     transition: background-color 0.3s ease, transform 0.2s;
 }
+.social-icons a:hover { background-color: var(--orange); transform: translateY(-3px); }
 
-.social-icons a:hover {
-    background-color: var(--orange);
-    transform: translateY(-3px);
-}
-
-/* Línea inferior y Copyright */
+/* Copyright */
 .footer-bottom {
-    max-width: 1100px;
-    margin: 40px auto 0;
-    padding-top: 20px;
-    border-top: 1px solid #3a3f43;
-    text-align: center;
+    max-width: 1100px; margin: 40px auto 0; padding-top: 20px;
+    border-top: 1px solid #3a3f43; text-align: center;
 }
+.footer-bottom p { font-size: 12px; color: #888e90; margin: 0; }
 
-.footer-bottom p {
-    font-size: 12px;
-    color: #888e90;
-    margin: 0;
-}
-
-/* =========================================
-   AJUSTE PARA QUE NO SE TAPE CON TU MENÚ
-   ========================================= */
-/* Le damos un margen superior para que no se pegue al contenido */
-#contenido {
-    margin-bottom: 0; 
+@media (max-width: 850px) {
+    .custom-footer { padding: 40px 20px 20px; }
+    .footer-container { grid-template-columns: 1fr; gap: 30px; }
+    .footer-col h4::after { left: 50%; transform: translateX(-50%); }
+    .footer-col { text-align: center; }
+    .social-icons { justify-content: center; }
+    .contact-info li { justify-content: center; }
 }
 
 /* Responsive para celulares */
