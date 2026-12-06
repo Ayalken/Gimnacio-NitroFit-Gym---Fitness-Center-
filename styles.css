@@ -69,7 +69,7 @@
     align-items: center;
 }
 
-/* El enlace del botón principal y su efecto luminoso */
+/* El enlace del botón principal */
 .top-nav-link {
     position: relative;
     padding: 8px 0;
@@ -79,65 +79,40 @@
     transition: color 0.2s ease;
 }
 
+/* Efecto luminoso al pasar el mouse por el botón */
 .top-nav-link:hover {
     color: var(--orange);
 }
 
-/* Línea luminosa que aparece debajo del botón */
 .top-nav-link::after {
     content: '';
     position: absolute;
     width: 0;
     height: 2px;
-    bottom: -2px; /* Posición de la línea */
+    bottom: 0; 
     left: 0;
     background-color: var(--orange);
-    box-shadow: 0 0 8px var(--orange), 0 0 12px var(--orange); /* Efecto de brillo */
+    box-shadow: 0 0 8px var(--orange), 0 0 12px var(--orange);
     transition: width 0.3s ease-in-out;
 }
 
-/* Animación: la línea crece al 100% al pasar el mouse por el grupo */
+/* La línea luminosa se expande si pasas el mouse por el contenedor */
 .top-nav-group:hover .top-nav-link::after {
     width: 100%;
-}
-
-/* El botón del triangulito (⌄) */
-.top-dropdown {
-    height: 100%;
-    display: flex;
-    align-items: center;
-}
-
-.dropdown-trigger {
-    width: 20px;
-    height: 28px;
-    display: grid;
-    place-items: center;
-    border: 1px solid transparent;
-    border-radius: 4px;
-    color: var(--orange);
-    font-size: 13px;
-    cursor: pointer;
-    transition: background 0.2s ease, border-color 0.2s ease;
-}
-
-.top-nav-group:hover .dropdown-trigger {
-    background: #ffffff10;
-    border-color: #ffffff1b;
 }
 
 /* El panel que contiene los subbotones */
 .top-dropdown-panel {
     display: none; /* Oculto por defecto */
     position: absolute;
-    top: 100%; /* Justo debajo del botón */
-    right: 0;  /* Alineado a la derecha para que no se salga de la pantalla */
+    top: 100%; /* Aparece justo debajo del texto */
+    right: 0;  /* Alineado a la derecha */
     flex-direction: column;
     min-width: 220px;
     max-width: 300px;
     max-height: 70vh;
     overflow-y: auto;
-    background-color: #17191b; /* Fondo sólido oscuro */
+    background-color: #17191b; /* Fondo oscuro sólido */
     border: 1px solid #ffffff1e;
     border-radius: 0 0 7px 7px;
     box-shadow: 0 18px 40px #0006;
@@ -145,17 +120,17 @@
     z-index: 100;
 }
 
-/* MAGIA: Mostrar el panel cuando el mouse entra al grupo del botón */
+/* MOSTRAR EL MENÚ: Cuando el mouse entra en el área del botón, aparece el panel */
 .top-nav-group:hover .top-dropdown-panel {
     display: flex;
 }
 
-/* Estilo de los subbotones dentro del panel */
+/* Estilo de los enlaces internos del submenú */
 .top-dropdown-panel a {
     padding: 9px 11px;
     color: #d0d2d3;
     border-radius: 4px;
-    font-size: 10px;
+    font-size: 11px;
     line-height: 1.4;
     text-decoration: none;
     transition: background 0.2s ease, color 0.2s ease;
