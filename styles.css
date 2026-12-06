@@ -155,20 +155,11 @@
    ========================================= */
 
 /* 1. Quitamos el scroll atrapado del contenido para que la página entera baje */
-body {
-    overflow: auto !important; /* La página entera ahora hace scroll */
+/*body {
+    overflow: auto !important;
     height: auto !important;
 }
-
-#contenido {
-    position: static !important; /* Quitamos el fixed de tu CSS original */
-    margin-left: 260px !important; /* Dejamos el espacio del índice izquierdo */
-    margin-top: 76px !important; /* Dejamos el espacio del menú superior */
-    min-height: calc(100vh - 76px) !important;
-    overflow: visible !important;
-    display: flex;
-    flex-direction: column;
-}
+*/
 
 /* 2. El Footer: Como ya no es fixed, fluye naturalmente al final */
 .custom-footer {
