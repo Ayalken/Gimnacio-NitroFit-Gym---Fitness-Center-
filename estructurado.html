@@ -1,11 +1,88 @@
-<!doctype html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#111315"><meta name="description" content="Análisis Estructurado del proyecto de análisis y diseño del sistema NitroFit."><title>NitroFit | Análisis Estructurado</title><link rel="icon" href="logo-nitrofit.jpg" type="image/jpeg"><link rel="stylesheet" href="styles.css"></head><body><header class="topbar" id="top"><a class="brand" href="index.html#inicio" title="Volver al inicio"><img src="logo-nitrofit.jpg" alt="Logo de Gimnasio NitroFit"><span><b>NITRO<span>FIT</span></b><small>GYM &amp; FITNESS CENTER</small></span></a><button class="menu-toggle" aria-expanded="false" aria-controls="top-nav" title="Mostrar navegación">Secciones <span>☰</span></button><nav id="top-nav" aria-label="Secciones principales">
-<div class="top-nav-group"><a class="top-nav-link" href="index.html#inicio" title="Abrir página: INICIO">INICIO</a><details class="top-dropdown"><summary aria-label="Desplegar apartados de INICIO" title="Mostrar subtítulos">⌄</summary><div class="top-dropdown-panel"><a href="index.html#inicio">Abrir Inicio</a><a href="index.html#indice-general">Resumen del proyecto</a><a href="index.html#oferta-gimnasio">Planes y horarios</a></div></details></div>
-<div class="top-nav-group"><a class="top-nav-link" href="marco.html#proyecto" title="Abrir página: MARCO TEÓRICO">MARCO TEÓRICO</a><details class="top-dropdown"><summary aria-label="Desplegar apartados de MARCO TEÓRICO" title="Mostrar subtítulos">⌄</summary><div class="top-dropdown-panel"><a href="marco.html#proyecto">Generalidades del proyecto</a><a href="marco.html#antecedentes">Antecedentes y conceptos</a><a href="marco.html#aplicacion-fitness">Aplicación en Fitness</a><a href="marco.html#situacion">Situación y problema</a><a href="marco.html#arbol-problemas">Árbol de problemas</a><a href="marco.html#objetivos">Objetivos</a><a href="marco.html#metodo">Método y alcance</a><a href="marco.html#planificacion">Planificación</a></div></details></div>
-<div class="top-nav-group"><a class="top-nav-link" href="estructurado.html#estructurado" title="Abrir página: ANÁLISIS ESTRUCTURADO">ANÁLISIS ESTRUCTURADO</a><details class="top-dropdown"><summary aria-label="Desplegar apartados de ANÁLISIS ESTRUCTURADO" title="Mostrar subtítulos">⌄</summary><div class="top-dropdown-panel"><a href="estructurado.html#estructurado">Abrir Análisis Estructurado</a><a href="estructurado.html#orientacion-dfd">Cómo leer los diagramas</a><a href="estructurado.html#ambiente">Modelo ambiental</a><a href="estructurado.html#eventos">Lista de eventos</a><a href="estructurado.html#dfd-contexto">DFD, nivel 0</a><a href="estructurado.html#dfd-nivel1">DFD, nivel 1</a><a href="estructurado.html#dfd-nivel2">DFD, nivel 2</a><a href="estructurado.html#catalogo-procesos">Catálogo de procesos</a><a href="estructurado.html#diccionario-datos">Diccionario de datos</a><a href="estructurado.html#especificacion-pago">Proceso de pago</a></div></details></div>
-<div class="top-nav-group"><a class="top-nav-link" href="uml.html#uml" title="Abrir página: ANÁLISIS O. OBJETOS">ANÁLISIS O. OBJETOS</a><details class="top-dropdown"><summary aria-label="Desplegar apartados de ANÁLISIS O. OBJETOS" title="Mostrar subtítulos">⌄</summary><div class="top-dropdown-panel"><a href="uml.html#uml">Abrir Análisis Orientado a Objetos</a><a href="uml.html#principios">Conceptos y principios</a><a href="uml.html#casos-uso">Casos de uso</a><a href="uml.html#clases">Diagrama de clases</a><a href="uml.html#secuencia">Diagrama de secuencia</a><a href="uml.html#requisitos">Requisitos</a></div></details></div>
-<div class="top-nav-group"><a class="top-nav-link" href="videos.html#videos" title="Abrir página: VIDEOS">VIDEOS</a><details class="top-dropdown"><summary aria-label="Desplegar apartados de VIDEOS" title="Mostrar subtítulos">⌄</summary><div class="top-dropdown-panel"><a href="videos.html#videos">Abrir sección de Videos</a><a href="videos.html#contenido-video">Espacio para agregar videos</a></div></details></div>
-<div class="top-nav-group"><a class="top-nav-link" href="equipo.html#equipo" title="Abrir página: CONTACTOS">CONTACTOS</a><details class="top-dropdown"><summary aria-label="Desplegar apartados de CONTACTOS" title="Mostrar subtítulos">⌄</summary><div class="top-dropdown-panel"><a href="equipo.html#equipo">Equipo auditor</a><a href="equipo.html#team-location">Ubicación del gimnasio</a><a href="equipo.html#cierre">Cierre del proyecto</a></div></details></div>
-</nav></header><aside class="side-index" aria-label="Índice de esta página"><button class="index-toggle" aria-expanded="true" aria-controls="side-index-links">Índice de esta página <span>⌄</span></button><div class="side-index-heading"><span class="tag">ÍNDICE</span><b>Análisis Estructurado</b><small>Elige un apartado para deslizarte a esa sección</small></div><nav id="side-index-links" aria-label="Subtítulos de esta página"><a href="#orientacion-dfd" title="Deslizar a Cómo leer los diagramas"><span>01</span>Cómo leer los diagramas</a><a href="#ambiente" title="Deslizar a Modelo ambiental"><span>02</span>Modelo ambiental</a><a href="#eventos" title="Deslizar a Lista de eventos"><span>03</span>Lista de eventos</a><a href="#dfd-contexto" title="Deslizar a DFD, nivel 0"><span>04</span>DFD, nivel 0</a><a href="#dfd-nivel1" title="Deslizar a DFD, nivel 1"><span>05</span>DFD, nivel 1</a><a href="#dfd-nivel2" title="Deslizar a DFD, nivel 2"><span>06</span>DFD, nivel 2</a><a href="#catalogo-procesos" title="Deslizar a Catálogo de procesos"><span>07</span>Catálogo de procesos</a><a href="#diccionario-datos" title="Deslizar a Diccionario de datos"><span>08</span>Diccionario de datos</a><a href="#especificacion-pago" title="Deslizar a Proceso de pago"><span>09</span>Proceso de pago</a></nav><div class="side-index-note">Todos los apartados de Análisis Estructurado están en esta página.</div></aside><main id="contenido"><section class="section structured-section" id="estructurado">
+<!doctype html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#111315"><meta name="description" content="Análisis Estructurado del proyecto de análisis y diseño del sistema NitroFit."><title>NitroFit | Análisis Estructurado</title><link rel="icon" href="logo-nitrofit.jpg" type="image/jpeg"><link rel="stylesheet" href="styles.css"></head><body>
+    <header class="topbar" id="top">
+        <a class="brand" href="index.html#inicio" title="Volver al inicio">
+            <img src="logo-nitrofit.jpg" alt="Logo de Gimnasio NitroFit">
+            <span><b>NITRO<span>FIT</span></b><small>GYM &amp; FITNESS CENTER</small></span>
+        </a>
+        <button class="menu-toggle" aria-expanded="false" aria-controls="top-nav" title="Mostrar navegación">Secciones <span>☰</span></button>
+        
+        <nav id="top-nav" aria-label="Secciones principales">
+            <!-- BOTÓN 1: INICIO -->
+            <div class="top-nav-group">
+                <a class="top-nav-link" href="index.html#inicio" title="Abrir página: INICIO">INICIO</a>
+                <div class="top-dropdown-panel">
+                    <a href="index.html#inicio">Abrir Inicio</a>
+                    <a href="index.html#indice-general">Resumen del proyecto</a>
+                    <a href="index.html#oferta-gimnasio">Planes y horarios</a>
+                </div>
+            </div>
+
+            <!-- BOTÓN 2: MARCO TEÓRICO -->
+            <div class="top-nav-group">
+                <a class="top-nav-link" href="marco.html#proyecto" title="Abrir página: MARCO TEÓRICO">MARCO TEÓRICO</a>
+                <div class="top-dropdown-panel">
+                    <a href="marco.html#proyecto">Generalidades del proyecto</a>
+                    <a href="marco.html#antecedentes">Antecedentes y conceptos</a>
+                    <a href="marco.html#aplicacion-fitness">Aplicación en Fitness</a>
+                    <a href="marco.html#situacion">Situación y problema</a>
+                    <a href="marco.html#arbol-problemas">Árbol de problemas</a>
+                    <a href="marco.html#objetivos">Objetivos</a>
+                    <a href="marco.html#metodo">Método y alcance</a>
+                    <a href="marco.html#planificacion">Planificación</a>
+                </div>
+            </div>
+
+            <!-- BOTÓN 3: ANÁLISIS ESTRUCTURADO -->
+            <div class="top-nav-group">
+                <a class="top-nav-link" href="estructurado.html#estructurado" title="Abrir página: ANÁLISIS ESTRUCTURADO">ANÁLISIS ESTRUCTURADO</a>
+                <div class="top-dropdown-panel">
+                    <a href="estructurado.html#estructurado">Abrir Análisis Estructurado</a>
+                    <a href="estructurado.html#orientacion-dfd">Cómo leer los diagramas</a>
+                    <a href="estructurado.html#ambiente">Modelo ambiental</a>
+                    <a href="estructurado.html#eventos">Lista de eventos</a>
+                    <a href="estructurado.html#dfd-contexto">DFD, nivel 0</a>
+                    <a href="estructurado.html#dfd-nivel1">DFD, nivel 1</a>
+                    <a href="estructurado.html#dfd-nivel2">DFD, nivel 2</a>
+                    <a href="estructurado.html#catalogo-procesos">Catálogo de procesos</a>
+                    <a href="estructurado.html#diccionario-datos">Diccionario de datos</a>
+                    <a href="estructurado.html#especificacion-pago">Proceso de pago</a>
+                </div>
+            </div>
+
+            <!-- BOTÓN 4: ANÁLISIS O. OBJETOS -->
+            <div class="top-nav-group">
+                <a class="top-nav-link" href="uml.html#uml" title="Abrir página: ANÁLISIS O. OBJETOS">ANÁLISIS O. OBJETOS</a>
+                <div class="top-dropdown-panel">
+                    <a href="uml.html#uml">Abrir Análisis Orientado a Objetos</a>
+                    <a href="uml.html#principios">Conceptos y principios</a>
+                    <a href="uml.html#casos-uso">Casos de uso</a>
+                    <a href="uml.html#clases">Diagrama de clases</a>
+                    <a href="uml.html#secuencia">Diagrama de secuencia</a>
+                    <a href="uml.html#requisitos">Requisitos</a>
+                </div>
+            </div>
+
+            <!-- BOTÓN 5: VIDEOS -->
+            <div class="top-nav-group">
+                <a class="top-nav-link" href="videos.html#videos" title="Abrir página: VIDEOS">VIDEOS</a>
+                <div class="top-dropdown-panel">
+                    <a href="videos.html#videos">Abrir sección de Videos</a>
+                    <a href="videos.html#contenido-video">Espacio para agregar videos</a>
+                </div>
+            </div>
+
+            <!-- BOTÓN 6: CONTACTOS -->
+            <div class="top-nav-group">
+                <a class="top-nav-link" href="equipo.html#equipo" title="Abrir página: CONTACTOS">CONTACTOS</a>
+                <div class="top-dropdown-panel">
+                    <a href="equipo.html#equipo">Equipo auditor</a>
+                    <a href="equipo.html#team-location">Ubicación del gimnasio</a>
+                    <a href="equipo.html#cierre">Cierre del proyecto</a>
+                </div>
+            </div>
+        </nav>
+    </header>     
+      <aside class="side-index" aria-label="Índice de esta página"><button class="index-toggle" aria-expanded="true" aria-controls="side-index-links">Índice de esta página <span>⌄</span></button><div class="side-index-heading"><span class="tag">ÍNDICE</span><b>Análisis Estructurado</b><small>Elige un apartado para deslizarte a esa sección</small></div><nav id="side-index-links" aria-label="Subtítulos de esta página"><a href="#orientacion-dfd" title="Deslizar a Cómo leer los diagramas"><span>01</span>Cómo leer los diagramas</a><a href="#ambiente" title="Deslizar a Modelo ambiental"><span>02</span>Modelo ambiental</a><a href="#eventos" title="Deslizar a Lista de eventos"><span>03</span>Lista de eventos</a><a href="#dfd-contexto" title="Deslizar a DFD, nivel 0"><span>04</span>DFD, nivel 0</a><a href="#dfd-nivel1" title="Deslizar a DFD, nivel 1"><span>05</span>DFD, nivel 1</a><a href="#dfd-nivel2" title="Deslizar a DFD, nivel 2"><span>06</span>DFD, nivel 2</a><a href="#catalogo-procesos" title="Deslizar a Catálogo de procesos"><span>07</span>Catálogo de procesos</a><a href="#diccionario-datos" title="Deslizar a Diccionario de datos"><span>08</span>Diccionario de datos</a><a href="#especificacion-pago" title="Deslizar a Proceso de pago"><span>09</span>Proceso de pago</a></nav><div class="side-index-note">Todos los apartados de Análisis Estructurado están en esta página.</div></aside><main id="contenido"><section class="section structured-section" id="estructurado">
       <div class="section-heading"><p class="eyebrow orange-text">05 / ANÁLISIS ESTRUCTURADO</p><h2>Seguir el recorrido<br><em>de los datos.</em></h2><p>El análisis estructurado describe cómo se mueve la información entre los roles del gimnasio, los procesos y los registros guardados.</p></div>
       <div class="concept-panel" id="orientacion-dfd"><span class="tag">¿QUÉ ES EL ANÁLISIS ESTRUCTURADO?</span><p>Es una forma de explicar un sistema separando sus procesos, las personas que intercambian información y los datos que se guardan. En NitroFit permite seguir una inscripción desde que recepción busca la ficha hasta que queda registrada la membresía y su pago.</p><div class="concept-steps"><span><b>Proceso</b> transforma información</span><span><b>Flecha</b> muestra qué dato viaja</span><span><b>Almacén</b> representa datos guardados</span><span><b>Entidad</b> es un rol fuera del sistema</span></div></div>
       <div class="environment-grid" id="ambiente">
