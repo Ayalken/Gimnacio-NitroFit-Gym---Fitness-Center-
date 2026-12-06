@@ -144,6 +144,169 @@
     width: 100%;
 }
 
+/* =========================================
+   DISEÑO DEL FOOTER (PIE DE PÁGINA)
+   ========================================= */
+
+/* Ocultamos el footer viejo (por si acaso) */
+footer:not(.main-footer) {
+    display: none;
+}
+
+.main-footer {
+    background-color: #17191b; /* Fondo oscuro del proyecto */
+    color: #aeb2b4;
+    padding: 60px 20px 20px;
+    font-family: var(--sans);
+    border-top: 1px solid #ffffff12;
+}
+
+.footer-container {
+    max-width: 1180px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: 1.5fr 1fr 1fr; /* Proporción de las columnas */
+    gap: 40px;
+}
+
+.footer-col .footer-brand {
+    display: inline-block;
+    font: 800 24px var(--display);
+    color: #fff;
+    letter-spacing: -1px;
+    text-decoration: none;
+    margin-bottom: 15px;
+}
+
+.footer-col .footer-brand span {
+    color: var(--orange);
+}
+
+.footer-col p {
+    font-size: 13px;
+    line-height: 1.8;
+    margin-bottom: 20px;
+    max-width: 350px;
+}
+
+.footer-col h4 {
+    color: #fff;
+    font: 700 16px var(--display);
+    margin-bottom: 20px;
+    position: relative;
+    padding-bottom: 10px;
+}
+
+/* Línea naranja debajo de los títulos */
+.footer-col h4::after {
+    content: '';
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    width: 40px;
+    height: 2px;
+    background-color: var(--orange);
+}
+
+/* Listas y Enlaces */
+.footer-col ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.footer-col ul li {
+    margin-bottom: 12px;
+}
+
+.footer-col ul a {
+    color: #aeb2b4;
+    font-size: 13px;
+    text-decoration: none;
+    transition: color 0.2s ease;
+}
+
+.footer-col ul a:hover {
+    color: var(--orange);
+}
+
+/* Contacto con iconos */
+.contact-info li {
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+    font-size: 13px;
+    line-height: 1.6;
+}
+
+.contact-info li span {
+    font-size: 16px;
+    color: var(--orange); /* Los emojis toman este color o se mantienen */
+}
+
+/* Iconos de Redes Sociales */
+.social-icons {
+    display: flex;
+    gap: 12px;
+}
+
+.social-icons a {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 36px;
+    height: 36px;
+    background-color: #ffffff10;
+    color: #fff;
+    border-radius: 50%;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: bold;
+    transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+.social-icons a:hover {
+    background-color: var(--orange);
+    transform: translateY(-3px);
+}
+
+/* Parte inferior (Copyright) */
+.footer-bottom {
+    max-width: 1180px;
+    margin: 40px auto 0;
+    padding-top: 20px;
+    border-top: 1px solid #ffffff12;
+    text-align: center;
+}
+
+.footer-bottom p {
+    font-size: 11px;
+    color: #7b8082;
+    margin: 0;
+}
+
+/* =========================================
+   RESPONSIVE (Para celulares y tablets)
+   ========================================= */
+@media (max-width: 850px) {
+    .footer-container {
+        grid-template-columns: 1fr 1fr; /* Pasa a 2 columnas */
+    }
+    .footer-col:first-child {
+        grid-column: 1 / -1; /* La primera columna ocupa todo el ancho */
+    }
+}
+
+@media (max-width: 650px) {
+    .footer-container {
+        grid-template-columns: 1fr; /* Pasa a 1 columna en celular */
+        gap: 30px;
+    }
+    .main-footer {
+        padding: 40px 20px 20px;
+    }
+}
+
 .top-dropdown-panel a:hover {
     background-color: #ffffff10;
     color: #ff9955;
