@@ -239,3 +239,10 @@
 
 /* Espacio entre número y texto en el índice lateral */
 .side-index nav a span{margin-right:10px;color:var(--orange);font:10px var(--mono)}
+
+#contenido > .custom-footer{
+  position:relative;
+  margin:0;
+  width:100%;
+  clear:both;
+}
