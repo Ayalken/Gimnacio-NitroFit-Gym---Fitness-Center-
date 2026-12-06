@@ -145,87 +145,92 @@
 }
 
 /* =========================================
-   FOOTER NARANJA Y POSICIÓN CORRECTA
+   FOOTER NARANJA FIJO AL PIE DE LA VENTANA
    ========================================= */
 
-/* 1. Ocultar el footer viejo si es que queda alguno */
+/* 1. Ocultar cualquier footer viejo */
 footer:not(.main-footer) { display: none; }
 
-/* 2. El nuevo Footer */
+/* 2. El contenedor principal: Fijo, abajo y a la derecha de la barra lateral */
 .main-footer {
+    position: fixed;       /* Lo fija en la pantalla */
+    bottom: 0;             /* Pegado abajo */
+    left: 260px;           /* Respeta el ancho de tu menú lateral izquierdo */
+    right: 0;              /* Llega hasta el borde derecho */
     background-color: var(--orange); /* Fondo Naranja */
-    color: #fff; /* Texto blanco para que contraste */
-    padding: 40px 20px 15px;
-    font-family: var(--sans);
-    width: 100%;
+    color: #ffffff;
+    padding: 20px 30px 15px;
+    z-index: 100;          /* Asegura que esté por encima del contenido */
+    box-shadow: 0 -4px 15px rgba(0,0,0,0.3); /* Sombra para separarlo del texto */
 }
 
-/* 3. Contenedor de columnas */
+/* 3. Columnas alineadas */
 .footer-container {
-    max-width: 1000px; /* Un poco más angosto para que se vea bien */
+    max-width: 1180px;
     margin: 0 auto;
     display: flex;
     justify-content: space-between;
     flex-wrap: wrap;
-    gap: 30px;
+    gap: 20px;
 }
 
-.footer-col {
-    flex: 1;
-    min-width: 200px;
-}
+.footer-col { flex: 1; min-width: 180px; }
 
-/* 4. Estilos de texto y enlaces en el fondo naranja */
+/* 4. Textos e Iconos */
 .footer-brand {
     display: inline-block;
-    font: 800 22px var(--display);
-    color: #fff;
+    font: 800 20px var(--display);
+    color: #ffffff;
     text-decoration: none;
-    margin-bottom: 10px;
+    margin-bottom: 8px;
 }
-.footer-brand span { color: #17191b; } /* La palabra FIT en oscuro para que resalte */
+.footer-brand span { color: #17191b; } /* "FIT" en color oscuro para que resalte */
 
-.footer-col p { font-size: 12px; line-height: 1.6; opacity: 0.9; }
+.footer-col p { 
+    font-size: 11px; 
+    line-height: 1.5; 
+    margin: 0; 
+    opacity: 0.95; 
+}
 
 .footer-col h4 {
-    color: #fff;
-    font: 700 15px var(--display);
-    margin-bottom: 12px;
+    color: #ffffff;
+    font: 700 14px var(--display);
+    margin: 0 0 8px 0;
 }
 
 .footer-col ul { list-style: none; padding: 0; margin: 0; }
-.footer-col ul li { margin-bottom: 6px; font-size: 12px; opacity: 0.9; }
-.footer-col ul a { color: #fff; text-decoration: none; transition: opacity 0.2s; }
-.footer-col ul a:hover { opacity: 0.7; }
+.footer-col ul li { margin-bottom: 4px; font-size: 11px; }
+.footer-col ul a { color: #ffffff; text-decoration: none; opacity: 0.9; }
+.footer-col ul a:hover { opacity: 1; text-decoration: underline; }
 
-/* 5. Copyright abajo */
+/* 5. Copyright */
 .footer-bottom {
-    max-width: 1000px;
-    margin: 25px auto 0;
-    padding-top: 15px;
-    border-top: 1px solid rgba(255, 255, 255, 0.3); /* Línea blanca transparente */
+    max-width: 1180px;
+    margin: 15px auto 0;
+    padding-top: 10px;
+    border-top: 1px solid rgba(255, 255, 255, 0.3);
     text-align: center;
     font-size: 10px;
 }
 
-/* =========================================
-   MAGIA PARA QUE EL FOOTER SE VAYA AL FONDO
-   ========================================= */
-
-/* Hacemos que el contenedor principal de tu página empuje el footer hacia abajo */
+/* 6. EL TRUCO: Darle espacio al contenido para que el scroll no quede tapado */
 #contenido {
-    display: flex;
-    flex-direction: column;
-    min-height: calc(100vh - 76px); /* 76px es el alto de tu barra superior */
+    padding-bottom: 220px !important; /* Empuja el final del texto hacia arriba del footer */
 }
 
-/* Hacemos que la última sección se expanda para empujar el footer */
-#contenido > section:last-of-type {
-    flex-grow: 1;
+/* 7. Adaptación para celulares y pantallas pequeñas */
+@media (max-width: 1050px) {
+    .main-footer { left: 230px; } /* Ajuste por si tu menú izquierdo se hace más angosto */
 }
 
-/* Ajuste para celulares */
 @media (max-width: 850px) {
-    #contenido { min-height: calc(100vh - 66px); }
-    .footer-container { flex-direction: column; gap: 20px; text-align: center; }
+    .main-footer {
+        left: 0; /* En celular desaparece la barra lateral */
+        padding: 15px;
+        max-height: 40vh; /* Evita que el footer ocupe toda la pantalla en móviles */
+        overflow-y: auto;
+    }
+    .footer-container { flex-direction: column; gap: 15px; }
+    #contenido { padding-bottom: 380px !important; } /* Más espacio en celular */
 }
