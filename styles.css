@@ -46,6 +46,10 @@
 .top-dropdown>summary:hover,.top-dropdown[open]>summary{background:#ffffff10;border-color:#ffffff1b}
 .top-dropdown-panel{left:0}
 .top-nav-group>.top-dropdown .top-dropdown-panel{left:auto;right:0}
+/* Al pasar el mouse sobre el botón del menú principal, muestra el panel desplegable */
+.menú desplegable superior:hover .panel desplegable superior {
+    mostrar: doblar; /* O usar visibility: visible según tu código existente */
+}
 @media(max-width:1050px){.top-nav-link{font-size:9px}}
 @media(max-width:850px){
   .topbar nav{height:auto;gap:0}
