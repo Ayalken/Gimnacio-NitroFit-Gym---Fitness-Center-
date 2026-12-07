@@ -536,3 +536,10 @@
 .nitro-tips-list strong {
     color: #111315;
 }
+.diagram-image {
+    display: block;
+    width: 100%;
+    max-width: 1000px;
+    height: auto;
+    margin: 0 auto;
+}
